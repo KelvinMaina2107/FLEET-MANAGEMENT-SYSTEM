@@ -1,0 +1,82 @@
+VEHICLE MANAGEMENT VARIABLES
+ 
+Dim vehicleID AS Integer
+Dim registrationNumber As String
+Dim vehicleMake AS String
+Dim vehicleModel As String
+Dim vehicleYear As Integer
+Dim vehicleType As String
+Dim currentMileage As Decimal
+Dim lastServiceMileage As Decimal
+Dim nextServiceMileage As Decimal
+Dim serviceStatus As String
+Dim vehicleStatus As String
+Dim fuelType As String
+
+DRIVER MANAGEMENT VARIABLES
+
+Dim driverID As Integer
+Dim firstName As String
+Dim lastName As String
+Dim fullName As String
+Dim phoneNumber As String
+Dim emailAddress As String
+Dim licenseNumber As String
+Dim licenseExpiryDate As Date
+Dim driverStatus As String
+Dim username As String
+Dim passwordHas As String
+
+
+TRIP MANAGEMENT VARIABLES
+
+Dim tripID As Integer
+Dim vehicleID As Integer
+Dim driverID As Integer
+Dim destination As String
+Dim departureDate As Date
+Dim expectedReturnDate As Date 
+Dim actualReturnDate As Date
+Dim startingMileage As Decimal
+Dim endingMileage As Decimal
+Dim actualDistance As Decimal
+Dim tripStatus As String
+Dim tripDescription As String
+
+FUEL MANAGEMENT VARIABLES
+
+Dim fuelID As Integer
+Dim vehicleID As Integer
+Dim tripID As Integer
+Dim fuelDate As Date
+Dim fuelQuantity As Decimal
+Dim pricePerLitre As Decimal
+Dim totalFuelCost As Decimal
+Dim fuelMileage As Decimal
+Dim fuelStation  As String
+Dim receiptNumber As String
+
+
+SERVICE DUE MONITORING VARIABLES
+
+Dim serviceID As Integer
+Dim vehicleID As Integer
+Dim serviceDate As Date
+Dim serviceType As String
+Dim serviceMileage As Decimal
+Dim nextServiceMileage As Decimal
+Dim currentMileage As Decimal
+Dim mileageToService As Decimal
+Dim serviceDescription As String
+Dim serviceDueStatus As String
+Dim serviceSearch As String
+Dim serviceMileageValid As Boolean
+Dim vehicleServiceDue As Boolean
+
+
+
+
+
+
+
+
