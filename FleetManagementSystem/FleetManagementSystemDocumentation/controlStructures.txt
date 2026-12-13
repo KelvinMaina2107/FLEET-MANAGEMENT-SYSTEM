@@ -1,0 +1,195 @@
+﻿FLEET MANAGEMENT SYSTEM CONTROL STRUCTURES.TXT
+
+1.DRIVER MAIN FORM
+
+If...Then...Else Statement : Used to check whether a driver has an assigned trip and display the appropriate information.
+If assignedTripID > 0 Then
+    lblTripStatus.Text = tripStatus
+    lblDestination.Text = tripDestination
+Else
+    lblTripStatus.Text = "No trip assigned"
+End If
+
+Select Case Statement : Used to display information depending on the status of the assigned trip.
+Select Case tripStatus
+
+    Case "Scheduled"
+        lblTripStatus.Text = "Trip Scheduled"
+
+    Case "Ongoing"
+        lblTripStatus.Text = "Trip In Progress"
+
+    Case "Completed"
+        lblTripStatus.Text = "Trip Completed"
+
+    Case "Cancelled"
+        lblTripStatus.Text = "Trip Cancelled"
+
+    Case Else
+        lblTripStatus.Text = "Unknown Status"
+
+End Select
+
+2.VEHICLE MANAGEMENT
+
+If...Then...Else Statement : Used to validate vehicle mileage before saving a vehicle.
+If currentMileage < 0 Then
+
+    MessageBox.Show("Mileage cannot be negative.")
+
+Else
+
+    MessageBox.Show("Vehicle details are valid.")
+
+End If
+
+For Each Loop : Used to process vehicle records displayed in a DataGridView
+For Each row As DataGridViewRow In dgvVehicles.Rows
+
+    If Not row.IsNewRow Then
+        ' Process each vehicle record
+    End If
+
+Next
+
+If...Then...Else Statement : Used to determine vehicle availability.
+If vehicleStatus = "Available" Then
+
+    lblStatus.Text = "Vehicle is available"
+
+ElseIf vehicleStatus = "Maintenance" Then
+
+    lblStatus.Text = "Vehicle under maintenance"
+
+Else
+
+    lblStatus.Text = "Vehicle is not available"
+
+End If
+
+3.DRIVER MANAGEMENT
+
+If...Then...Else Statement : Used to check whether a driver's licence has expired
+If licenseExpiryDate < Date.Today Then
+
+    MessageBox.Show("Driver's licence has expired.")
+
+Else
+
+    MessageBox.Show("Driver's licence is valid.")
+
+End If
+
+If...Then...Else Statement : Used to check the driver's employment status.
+If driverStatus = "Active" Then
+
+    lblDriverStatus.Text = "Active Driver"
+
+Else
+
+    lblDriverStatus.Text = "Inactive Driver"
+
+End If
+
+4.TRIP MANAGEMENT
+
+If...Then...Else Statement : Used to validate trip mileage.
+If endingMileage.HasValue AndAlso
+   endingMileage.Value < startingMileage Then
+
+    MessageBox.Show("Ending mileage cannot be less than starting mileage.")
+
+Else
+
+    MessageBox.Show("Mileage is valid.")
+
+End If
+
+If...Then...Else Statement : Used to validate trip dates.
+If expectedReturnDate < departureDate Then
+
+    MessageBox.Show("Expected return date cannot be earlier than departure date.")
+
+Else
+
+    MessageBox.Show("Trip dates are valid.")
+
+End If
+
+Select Case Statement : Used to handle different trip statuses.
+Select Case tripStatus
+
+    Case "Scheduled"
+        lblTripStatus.Text = "Scheduled"
+
+    Case "Ongoing"
+        lblTripStatus.Text = "Trip in progress"
+
+    Case "Completed"
+        lblTripStatus.Text = "Trip completed"
+
+    Case "Cancelled"
+        lblTripStatus.Text = "Trip cancelled"
+
+End Select
+
+Calculation Statement : Used to calculate the distance travelled by a vehicle.
+If endingMileage.HasValue Then
+
+    distanceTravelled = endingMileage.Value - startingMileage
+
+End If
+
+5. FUEL MANAGEMENT
+
+If...Then...Else Statement : Used to validate the quantity of fuel entered.
+If quantityLitres <= 0 Then
+
+    MessageBox.Show("Fuel quantity must be greater than zero.")
+
+Else
+
+    MessageBox.Show("Fuel quantity is valid.")
+
+End If
+
+If...Then...Else Statement : Used to validate the fuel price.
+If pricePerLitre <= 0 Then
+
+    MessageBox.Show("Price per litre must be greater than zero.")
+
+Else
+
+    MessageBox.Show("Fuel price is valid.")
+
+End If
+
+Calculation Statement : Used to calculate the total fuel cost.
+totalCost = quantityLitres * pricePerLitre
+
+6.SERVICE DUE MONITORING
+
+If...Then...Else Statement : Used to determine whether a vehicle requires servicing.
+If currentMileage >= nextServiceMileage Then
+
+    serviceStatus = "Service Due"
+
+Else
+
+    serviceStatus = "Not Yet Due"
+
+End If
+
+If...Then...Else Statement : Used to validate the next service mileage.
+If nextServiceMileage <= serviceMileage Then
+
+    MessageBox.Show("Next service mileage must be greater than service mileage.")
+
+Else
+
+    MessageBox.Show("Service mileage is valid.")
+
+End If
+
+Calculation Statement : Used to calculate the remaining mileage before the next service.
+mileageRemaining = nextServiceMileage - currentMileage

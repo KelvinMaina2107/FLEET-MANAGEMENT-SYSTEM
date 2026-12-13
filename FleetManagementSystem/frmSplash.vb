@@ -14,8 +14,9 @@ Public Class frmSplash
         lblStatusIcon.Text = ""
         lblStatus.ForeColor = Color.White
 
-        prgLoading.Style = ProgressBarStyle.Marquee
-        prgLoading.MarqueeAnimationSpeed = 30
+        progessLoading.Style = ProgressBarStyle.Marquee
+        progessLoading.MarqueeAnimationSpeed = 30
+
 
         ' Give the user time to see the loading indicator.
         Await Task.Delay(500)
@@ -46,8 +47,8 @@ Public Class frmSplash
         Finally
 
             ' Stop the loading animation.
-            prgLoading.Style = ProgressBarStyle.Blocks
-            prgLoading.Value = 100
+            progessLoading.Style = ProgressBarStyle.Blocks
+            progessLoading.Value = 100
 
             ' Start the timer regardless of the connection result.
             tmrNext.Start()

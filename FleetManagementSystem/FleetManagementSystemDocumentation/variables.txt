@@ -1,0 +1,87 @@
+﻿FLEET MANAGEMENT SYSTEM
+
+VARIABLES.TXT
+
+DRIVER MAIN FORM VARIABLES 
+
+Dim driverUserID As Integer
+Dim driverID As Integer
+Dim driverName As String
+Dim assignedTripID As Integer
+Dim assignedVehicleID As Integer
+Dim assignedVehicleRegistration As String
+Dim tripDestination As String
+Dim tripStatus As String
+Dim expectedReturnDate As Nullable(Of Date)
+
+VEHICLE MANAGEMENT VARIABLES 
+
+Dim vehicleID As Integer
+Dim registrationNumber As String
+Dim make As String
+Dim model As String
+Dim manufactureYear As Integer
+Dim vehicleType As String
+Dim currentMileage As Decimal
+Dim vehicleStatus As String
+Dim vehicleSearchText As String
+Dim selectedVehicleID As Integer
+
+DRIVER MANAGEMENT VARIABLES 
+
+Dim driverID As Integer
+Dim linkedUserID As Nullable(Of Integer)
+Dim firstName As String
+Dim lastName As String
+Dim phoneNumber As String
+Dim licenseNumber As String
+Dim licenseExpiryDate As Date
+Dim driverStatus As String
+Dim driverSearchText As String
+Dim selectedDriverID As Integer
+
+TRIP MANAGEMENT VARIABLES 
+
+Dim tripID As Integer
+Dim tripVehicleID As Integer
+Dim tripDriverID As Integer
+Dim destination As String
+Dim departureDate As Date
+Dim expectedReturnDate As Date
+Dim actualReturnDate As Nullable(Of Date)
+Dim startingMileage As Decimal
+Dim endingMileage As Nullable(Of Decimal)
+Dim tripStatus As String
+Dim distanceTravelled As Decimal
+Dim tripSearchText As String
+Dim tripDateFilter As Nullable(Of Date)
+Dim selectedTripID As Integer
+
+FUEL MANAGEMENT VARIABLES 
+
+Dim fuelID As Integer
+Dim fuelVehicleID As Integer
+Dim fuelTripID As Nullable(Of Integer)
+Dim fuelDate As Date
+Dim quantityLitres As Decimal
+Dim pricePerLitre As Decimal
+Dim totalCost As Decimal
+Dim refuellingMileage As Decimal
+Dim fuelSearchText As String
+Dim selectedFuelID As IntegeR
+
+SERVICE DUE MONITORING VARIABLES 
+
+Dim serviceID As Integer
+Dim vehicleID As Integer
+Dim serviceDate As Date
+Dim serviceType As String
+Dim serviceMileage As Decimal
+Dim nextServiceMileage As Decimal
+Dim currentMileage As Decimal
+Dim serviceDescription As String
+Dim mileageRemaining As Decimal
+Dim serviceStatus As String
+Dim serviceSearchText As String
+Dim selectedServiceID As Integer
+

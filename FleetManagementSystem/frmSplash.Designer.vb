@@ -27,28 +27,29 @@ Partial Class frmSplash
         lblStatusIcon = New Label()
         tmrNext = New Timer(components)
         pnlTitleBar = New Panel()
-        picAppLogo = New PictureBox()
-        lblAppName = New Label()
-        btnClose = New Button()
         btnMinimize = New Button()
+        btnClose = New Button()
+        lblAppName = New Label()
+        picAppLogo = New PictureBox()
         pnlMain = New Panel()
-        picSystemLogo = New PictureBox()
-        lblSystemTitle = New Label()
-        lblTagline = New Label()
-        picVehicles = New PictureBox()
-        progressLoading = New ProgressBar()
-        lblPercentage = New Label()
-        lblConnectionStatus = New Label()
         pnlFooter = New FlowLayoutPanel()
         lblCopyright = New Label()
         lblVersion = New Label()
+        lblStatus = New Label()
+        lblPercentage = New Label()
+        progessLoading = New ProgressBar()
+        picVehicles = New PictureBox()
+        lblTagline = New Label()
+        lblSystemTitle = New Label()
+        picSystemLogo = New PictureBox()
         timerLoading = New Timer(components)
+        lblIcon = New Label()
         pnlTitleBar.SuspendLayout()
         CType(picAppLogo, ComponentModel.ISupportInitialize).BeginInit()
         pnlMain.SuspendLayout()
-        CType(picSystemLogo, ComponentModel.ISupportInitialize).BeginInit()
-        CType(picVehicles, ComponentModel.ISupportInitialize).BeginInit()
         pnlFooter.SuspendLayout()
+        CType(picVehicles, ComponentModel.ISupportInitialize).BeginInit()
+        CType(picSystemLogo, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
         ' lblStatusIcon
@@ -79,42 +80,6 @@ Partial Class frmSplash
         pnlTitleBar.Size = New Size(1100, 50)
         pnlTitleBar.TabIndex = 7
         ' 
-        ' picAppLogo
-        ' 
-        picAppLogo.BackColor = Color.Transparent
-        picAppLogo.Image = CType(resources.GetObject("picAppLogo.Image"), Image)
-        picAppLogo.Location = New Point(0, 3)
-        picAppLogo.Name = "picAppLogo"
-        picAppLogo.Size = New Size(114, 47)
-        picAppLogo.SizeMode = PictureBoxSizeMode.Zoom
-        picAppLogo.TabIndex = 0
-        picAppLogo.TabStop = False
-        ' 
-        ' lblAppName
-        ' 
-        lblAppName.AutoSize = True
-        lblAppName.BackColor = Color.Transparent
-        lblAppName.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblAppName.ForeColor = Color.White
-        lblAppName.Location = New Point(98, 9)
-        lblAppName.Name = "lblAppName"
-        lblAppName.Size = New Size(313, 32)
-        lblAppName.TabIndex = 1
-        lblAppName.Text = "Fleet Management System"
-        ' 
-        ' btnClose
-        ' 
-        btnClose.Anchor = AnchorStyles.Top Or AnchorStyles.Right
-        btnClose.FlatStyle = FlatStyle.Flat
-        btnClose.Font = New Font("Segoe UI", 17F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        btnClose.ForeColor = Color.White
-        btnClose.Location = New Point(1055, 0)
-        btnClose.Name = "btnClose"
-        btnClose.Size = New Size(45, 57)
-        btnClose.TabIndex = 2
-        btnClose.Text = "×"
-        btnClose.UseVisualStyleBackColor = True
-        ' 
         ' btnMinimize
         ' 
         btnMinimize.FlatStyle = FlatStyle.Flat
@@ -126,14 +91,51 @@ Partial Class frmSplash
         btnMinimize.Text = "−"
         btnMinimize.UseVisualStyleBackColor = True
         ' 
+        ' btnClose
+        ' 
+        btnClose.Anchor = AnchorStyles.Top Or AnchorStyles.Right
+        btnClose.FlatStyle = FlatStyle.Flat
+        btnClose.Font = New Font("Segoe UI", 17.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnClose.ForeColor = Color.White
+        btnClose.Location = New Point(1055, 0)
+        btnClose.Name = "btnClose"
+        btnClose.Size = New Size(45, 57)
+        btnClose.TabIndex = 2
+        btnClose.Text = "×"
+        btnClose.UseVisualStyleBackColor = True
+        ' 
+        ' lblAppName
+        ' 
+        lblAppName.AutoSize = True
+        lblAppName.BackColor = Color.Transparent
+        lblAppName.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblAppName.ForeColor = Color.White
+        lblAppName.Location = New Point(98, 9)
+        lblAppName.Name = "lblAppName"
+        lblAppName.Size = New Size(313, 32)
+        lblAppName.TabIndex = 1
+        lblAppName.Text = "Fleet Management System"
+        ' 
+        ' picAppLogo
+        ' 
+        picAppLogo.BackColor = Color.Transparent
+        picAppLogo.Image = CType(resources.GetObject("picAppLogo.Image"), Image)
+        picAppLogo.Location = New Point(0, 3)
+        picAppLogo.Name = "picAppLogo"
+        picAppLogo.Size = New Size(114, 47)
+        picAppLogo.SizeMode = PictureBoxSizeMode.Zoom
+        picAppLogo.TabIndex = 0
+        picAppLogo.TabStop = False
+        ' 
         ' pnlMain
         ' 
         pnlMain.AutoSize = True
         pnlMain.BackColor = Color.Transparent
+        pnlMain.Controls.Add(lblIcon)
         pnlMain.Controls.Add(pnlFooter)
-        pnlMain.Controls.Add(lblConnectionStatus)
+        pnlMain.Controls.Add(lblStatus)
         pnlMain.Controls.Add(lblPercentage)
-        pnlMain.Controls.Add(progressLoading)
+        pnlMain.Controls.Add(progessLoading)
         pnlMain.Controls.Add(picVehicles)
         pnlMain.Controls.Add(lblTagline)
         pnlMain.Controls.Add(lblSystemTitle)
@@ -144,78 +146,6 @@ Partial Class frmSplash
         pnlMain.Name = "pnlMain"
         pnlMain.Size = New Size(1100, 600)
         pnlMain.TabIndex = 8
-        ' 
-        ' picSystemLogo
-        ' 
-        picSystemLogo.BackColor = Color.Transparent
-        picSystemLogo.Image = CType(resources.GetObject("picSystemLogo.Image"), Image)
-        picSystemLogo.Location = New Point(161, 20)
-        picSystemLogo.Name = "picSystemLogo"
-        picSystemLogo.Size = New Size(100, 65)
-        picSystemLogo.SizeMode = PictureBoxSizeMode.Zoom
-        picSystemLogo.TabIndex = 0
-        picSystemLogo.TabStop = False
-        ' 
-        ' lblSystemTitle
-        ' 
-        lblSystemTitle.AutoSize = True
-        lblSystemTitle.Font = New Font("Segoe UI", 25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblSystemTitle.Location = New Point(281, 20)
-        lblSystemTitle.Name = "lblSystemTitle"
-        lblSystemTitle.Size = New Size(747, 67)
-        lblSystemTitle.TabIndex = 1
-        lblSystemTitle.Text = "FLEET MANAGEMENT SYSTEM"
-        ' 
-        ' lblTagline
-        ' 
-        lblTagline.AutoSize = True
-        lblTagline.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        lblTagline.ForeColor = Color.FromArgb(CByte(120), CByte(132), CByte(123))
-        lblTagline.Location = New Point(369, 103)
-        lblTagline.Name = "lblTagline"
-        lblTagline.Size = New Size(357, 32)
-        lblTagline.TabIndex = 2
-        lblTagline.Text = "Manage  •  Monitor  •  Maintain"
-        ' 
-        ' picVehicles
-        ' 
-        picVehicles.BackColor = Color.FromArgb(CByte(248), CByte(250), CByte(248))
-        picVehicles.Image = CType(resources.GetObject("picVehicles.Image"), Image)
-        picVehicles.Location = New Point(0, 161)
-        picVehicles.Name = "picVehicles"
-        picVehicles.Size = New Size(1100, 210)
-        picVehicles.SizeMode = PictureBoxSizeMode.StretchImage
-        picVehicles.TabIndex = 3
-        picVehicles.TabStop = False
-        ' 
-        ' progressLoading
-        ' 
-        progressLoading.Location = New Point(161, 392)
-        progressLoading.Name = "progressLoading"
-        progressLoading.Size = New Size(700, 18)
-        progressLoading.Style = ProgressBarStyle.Continuous
-        progressLoading.TabIndex = 4
-        ' 
-        ' lblPercentage
-        ' 
-        lblPercentage.AutoSize = True
-        lblPercentage.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblPercentage.Location = New Point(881, 378)
-        lblPercentage.Name = "lblPercentage"
-        lblPercentage.Size = New Size(49, 32)
-        lblPercentage.TabIndex = 5
-        lblPercentage.Text = "0%"
-        ' 
-        ' lblConnectionStatus
-        ' 
-        lblConnectionStatus.AutoSize = True
-        lblConnectionStatus.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        lblConnectionStatus.ForeColor = Color.FromArgb(CByte(120), CByte(132), CByte(123))
-        lblConnectionStatus.Location = New Point(409, 478)
-        lblConnectionStatus.Name = "lblConnectionStatus"
-        lblConnectionStatus.Size = New Size(286, 32)
-        lblConnectionStatus.TabIndex = 6
-        lblConnectionStatus.Text = "Connecting to Database..."
         ' 
         ' pnlFooter
         ' 
@@ -249,13 +179,93 @@ Partial Class frmSplash
         lblVersion.TabIndex = 1
         lblVersion.Text = "Version 1.0.0"
         ' 
+        ' lblStatus
+        ' 
+        lblStatus.AutoSize = True
+        lblStatus.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        lblStatus.ForeColor = Color.FromArgb(CByte(120), CByte(132), CByte(123))
+        lblStatus.Location = New Point(387, 424)
+        lblStatus.Name = "lblStatus"
+        lblStatus.Size = New Size(286, 32)
+        lblStatus.TabIndex = 6
+        lblStatus.Text = "Connecting to Database..."
+        ' 
+        ' lblPercentage
+        ' 
+        lblPercentage.AutoSize = True
+        lblPercentage.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblPercentage.Location = New Point(881, 378)
+        lblPercentage.Name = "lblPercentage"
+        lblPercentage.Size = New Size(49, 32)
+        lblPercentage.TabIndex = 5
+        lblPercentage.Text = "0%"
+        ' 
+        ' progessLoading
+        ' 
+        progessLoading.Location = New Point(161, 392)
+        progessLoading.Name = "progessLoading"
+        progessLoading.Size = New Size(700, 18)
+        progessLoading.Style = ProgressBarStyle.Continuous
+        progessLoading.TabIndex = 4
+        ' 
+        ' picVehicles
+        ' 
+        picVehicles.BackColor = Color.FromArgb(CByte(248), CByte(250), CByte(248))
+        picVehicles.Image = CType(resources.GetObject("picVehicles.Image"), Image)
+        picVehicles.Location = New Point(0, 161)
+        picVehicles.Name = "picVehicles"
+        picVehicles.Size = New Size(1100, 210)
+        picVehicles.SizeMode = PictureBoxSizeMode.StretchImage
+        picVehicles.TabIndex = 3
+        picVehicles.TabStop = False
+        ' 
+        ' lblTagline
+        ' 
+        lblTagline.AutoSize = True
+        lblTagline.Font = New Font("Segoe UI", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        lblTagline.ForeColor = Color.FromArgb(CByte(120), CByte(132), CByte(123))
+        lblTagline.Location = New Point(369, 103)
+        lblTagline.Name = "lblTagline"
+        lblTagline.Size = New Size(357, 32)
+        lblTagline.TabIndex = 2
+        lblTagline.Text = "Manage  •  Monitor  •  Maintain"
+        ' 
+        ' lblSystemTitle
+        ' 
+        lblSystemTitle.AutoSize = True
+        lblSystemTitle.Font = New Font("Segoe UI", 25.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblSystemTitle.Location = New Point(281, 20)
+        lblSystemTitle.Name = "lblSystemTitle"
+        lblSystemTitle.Size = New Size(747, 67)
+        lblSystemTitle.TabIndex = 1
+        lblSystemTitle.Text = "FLEET MANAGEMENT SYSTEM"
+        ' 
+        ' picSystemLogo
+        ' 
+        picSystemLogo.BackColor = Color.Transparent
+        picSystemLogo.Image = CType(resources.GetObject("picSystemLogo.Image"), Image)
+        picSystemLogo.Location = New Point(161, 20)
+        picSystemLogo.Name = "picSystemLogo"
+        picSystemLogo.Size = New Size(100, 65)
+        picSystemLogo.SizeMode = PictureBoxSizeMode.Zoom
+        picSystemLogo.TabIndex = 0
+        picSystemLogo.TabStop = False
+        ' 
         ' timerLoading
         ' 
         timerLoading.Interval = 40
         ' 
+        ' lblIcon
+        ' 
+        lblIcon.AutoSize = True
+        lblIcon.Location = New Point(499, 465)
+        lblIcon.Name = "lblIcon"
+        lblIcon.Size = New Size(0, 25)
+        lblIcon.TabIndex = 8
+        ' 
         ' frmSplash
         ' 
-        AutoScaleDimensions = New SizeF(10F, 25F)
+        AutoScaleDimensions = New SizeF(10.0F, 25.0F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(244), CByte(244), CByte(245))
         ClientSize = New Size(1100, 650)
@@ -276,10 +286,10 @@ Partial Class frmSplash
         CType(picAppLogo, ComponentModel.ISupportInitialize).EndInit()
         pnlMain.ResumeLayout(False)
         pnlMain.PerformLayout()
-        CType(picSystemLogo, ComponentModel.ISupportInitialize).EndInit()
-        CType(picVehicles, ComponentModel.ISupportInitialize).EndInit()
         pnlFooter.ResumeLayout(False)
         pnlFooter.PerformLayout()
+        CType(picVehicles, ComponentModel.ISupportInitialize).EndInit()
+        CType(picSystemLogo, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -295,12 +305,13 @@ Partial Class frmSplash
     Friend WithEvents lblSystemTitle As Label
     Friend WithEvents picVehicles As PictureBox
     Friend WithEvents lblTagline As Label
-    Friend WithEvents progressLoading As ProgressBar
-    Friend WithEvents lblConnectionStatus As Label
+    Friend WithEvents progessLoading As ProgressBar
+    Friend WithEvents lblStatus As Label
     Friend WithEvents lblPercentage As Label
     Friend WithEvents pnlFooter As FlowLayoutPanel
     Friend WithEvents lblCopyright As Label
     Friend WithEvents lblVersion As Label
     Friend WithEvents timerLoading As Timer
+    Friend WithEvents lblIcon As Label
 
 End Class
