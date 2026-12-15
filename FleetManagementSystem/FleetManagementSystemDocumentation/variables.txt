@@ -4,84 +4,83 @@ VARIABLES.TXT
 
 DRIVER MAIN FORM VARIABLES 
 
-Dim driverUserID As Integer
-Dim driverID As Integer
-Dim driverName As String
-Dim assignedTripID As Integer
-Dim assignedVehicleID As Integer
-Dim assignedVehicleRegistration As String
-Dim tripDestination As String
-Dim tripStatus As String
-Dim expectedReturnDate As Nullable(Of Date)
+Dim intDriverUserID As Integer
+Dim intDriverID As Integer
+Dim strDriverName As String
+Dim intAssignedTripID As Integer
+Dim intAssignedVehicleID As Integer
+Dim strAssignedVehicleRegistration As String
+Dim strTripDestination As String
+Dim strTripStatus As String
+Dim ndtmExpectedReturnDate As Nullable(Of Date)
 
 VEHICLE MANAGEMENT VARIABLES 
 
-Dim vehicleID As Integer
-Dim registrationNumber As String
-Dim make As String
-Dim model As String
-Dim manufactureYear As Integer
-Dim vehicleType As String
-Dim currentMileage As Decimal
-Dim vehicleStatus As String
-Dim vehicleSearchText As String
-Dim selectedVehicleID As Integer
+Dim intVehicleID As Integer
+Dim strRegistrationNumber As String
+Dim strMake As String
+Dim strModel As String
+Dim intManufactureYear As Integer
+Dim strVehicleType As String
+Dim decCurrentMileage As Decimal
+Dim strVehicleStatus As String
+Dim strVehicleSearchText As String
+Dim intSelectedVehicleID As Integer
 
 DRIVER MANAGEMENT VARIABLES 
 
-Dim driverID As Integer
-Dim linkedUserID As Nullable(Of Integer)
-Dim firstName As String
-Dim lastName As String
-Dim phoneNumber As String
-Dim licenseNumber As String
-Dim licenseExpiryDate As Date
-Dim driverStatus As String
-Dim driverSearchText As String
-Dim selectedDriverID As Integer
+Dim intDriverID As Integer
+Dim nintLinkedUserID As Nullable(Of Integer)
+Dim strFirstName As String
+Dim strLastName As String
+Dim strPhoneNumber As String
+Dim strLicenseNumber As String
+Dim dtmLicenseExpiryDate As Date
+Dim strDriverStatus As String
+Dim strDriverSearchText As String
+Dim intSelectedDriverID As Integer
 
 TRIP MANAGEMENT VARIABLES 
 
-Dim tripID As Integer
-Dim tripVehicleID As Integer
-Dim tripDriverID As Integer
-Dim destination As String
-Dim departureDate As Date
-Dim expectedReturnDate As Date
-Dim actualReturnDate As Nullable(Of Date)
-Dim startingMileage As Decimal
-Dim endingMileage As Nullable(Of Decimal)
-Dim tripStatus As String
-Dim distanceTravelled As Decimal
-Dim tripSearchText As String
-Dim tripDateFilter As Nullable(Of Date)
-Dim selectedTripID As Integer
+Dim intTripID As Integer
+Dim intTripVehicleID As Integer
+Dim intTripDriverID As Integer
+Dim strDestination As String
+Dim dtmDepartureDate As Date
+Dim dtmExpectedReturnDate As Date
+Dim ndtmActualReturnDate As Nullable(Of Date)
+Dim ndecStartingMileage As Nullable(Of Decimal)
+Dim ndecEndingMileage As Nullable(Of Decimal)
+Dim strTripStatus As String
+Dim decDistanceTravelled As Decimal
+Dim strTripSearchText As String
+Dim ndtmTripDateFilter As Nullable(Of Date)
+Dim intSelectedTripID As Integer
 
 FUEL MANAGEMENT VARIABLES 
 
-Dim fuelID As Integer
-Dim fuelVehicleID As Integer
-Dim fuelTripID As Nullable(Of Integer)
-Dim fuelDate As Date
-Dim quantityLitres As Decimal
-Dim pricePerLitre As Decimal
-Dim totalCost As Decimal
-Dim refuellingMileage As Decimal
-Dim fuelSearchText As String
-Dim selectedFuelID As IntegeR
+Dim intFuelID As Integer
+Dim intFuelVehicleID As Integer
+Dim nintFuelTripID As Nullable(Of Integer)
+Dim dtmFuelDate As Date
+Dim decQuantityLitres As Decimal
+Dim decPricePerLitre As Decimal
+Dim decTotalCost As Decimal
+Dim decRefuellingMileage As Decimal
+Dim strFuelSearchText As String
+Dim intSelectedFuelID As Integer
 
 SERVICE DUE MONITORING VARIABLES 
 
-Dim serviceID As Integer
-Dim vehicleID As Integer
-Dim serviceDate As Date
-Dim serviceType As String
-Dim serviceMileage As Decimal
-Dim nextServiceMileage As Decimal
-Dim currentMileage As Decimal
-Dim serviceDescription As String
-Dim mileageRemaining As Decimal
-Dim serviceStatus As String
-Dim serviceSearchText As String
-Dim selectedServiceID As Integer
-
+Dim intServiceID As Integer
+Dim intVehicleID As Integer
+Dim dtmServiceDate As Date
+Dim strServiceType As String
+Dim decServiceMileage As Decimal
+Dim decNextServiceMileage As Decimal
+Dim decCurrentMileage As Decimal
+Dim strServiceDescription As String
+Dim decMileageRemaining As Decimal
+Dim strServiceStatus As String
+Dim strServiceSearchText As String
+Dim intSelectedServiceID As Integer
